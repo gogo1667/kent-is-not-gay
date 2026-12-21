@@ -160,9 +160,9 @@ footer {
 
 .locations {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin: 28px 0 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -170,59 +170,55 @@ footer {
 .location-card {
   display: grid;
   grid-template-columns: auto 1fr auto;
-  gap: 16px;
-  align-items: start;
-  padding: 22px;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 14px;
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 14px;
   transition: transform 0.18s ease, border-color 0.18s ease;
 }
 
 .location-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   border-color: rgba(30, 160, 255, 0.55);
 }
 
 .pin {
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   background: #000;
   border: 2px solid #fff;
   font-family: "Bebas Neue", sans-serif;
-  font-size: 1.3rem;
+  font-size: 1.05rem;
   letter-spacing: 0.06em;
 }
 
 .location-card h3 {
   margin: 0;
   font-family: "Bebas Neue", sans-serif;
-  font-size: 1.8rem;
+  font-size: 1.35rem;
   letter-spacing: 0.04em;
+  line-height: 1;
 }
 
 .place {
-  margin: 2px 0 8px;
+  margin: 3px 0 0;
   color: var(--blue);
+  font-size: 0.88rem;
   font-weight: 700;
-}
-
-.note {
-  margin: 0;
-  color: var(--muted);
-  font-size: 0.95rem;
 }
 
 .status {
   align-self: center;
-  padding: 6px 10px;
+  padding: 4px 8px;
   color: #04140a;
   background: #4ade80;
   border-radius: 999px;
-  font-size: 0.75rem;
+  font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -326,6 +322,12 @@ footer p {
   margin: 16px 0 0;
 }
 
+@media (max-width: 980px) {
+  .locations {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 800px) {
   .locations,
   .tally {
@@ -349,11 +351,6 @@ footer p {
   }
 
   .location-card {
-    grid-template-columns: auto 1fr;
-  }
-
-  .status {
-    grid-column: 2;
-    justify-self: start;
+    grid-template-columns: auto 1fr auto;
   }
 }
