@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Outfit:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=9" />
+    <link rel="stylesheet" href="styles.css?v=13" />
   </head>
   <body>
     <div class="rainbow-bar" aria-hidden="true"></div>
@@ -131,6 +131,41 @@
         </div>
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
       </section>
+
+      <section class="comments" id="comments">
+        <p class="section-label">Public record</p>
+        <h2>Leave a comment</h2>
+        <p class="comments-intro">
+          Add your name to the record.
+        </p>
+
+        <form class="comment-form" id="comment-form">
+          <label>
+            Name
+            <input id="comment-name" name="name" type="text" maxlength="80" autocomplete="name" required />
+          </label>
+          <label>
+            Comment
+            <textarea
+              id="comment-text"
+              name="comment"
+              maxlength="500"
+              rows="4"
+              required
+            ></textarea>
+          </label>
+          <button type="submit" class="btn primary">Post comment</button>
+        </form>
+
+        <div class="owner-tools">
+          <button type="button" class="btn ghost" id="owner-sign-in">Owner sign in</button>
+          <button type="button" class="btn ghost" id="owner-sign-out" hidden>Owner sign out</button>
+        </div>
+
+        <p class="comment-status" id="comment-status" role="status" aria-live="polite"></p>
+        <p class="comment-empty" id="comment-empty">No comments yet. Be the first to testify.</p>
+        <ol class="comment-list" id="comment-list"></ol>
+      </section>
     </main>
 
     <footer>
@@ -138,6 +173,7 @@
       <p>Kent Is Not Gay · Official public record · Est. wherever the proof showed up</p>
     </footer>
 
-    <script src="script.js?v=9"></script>
+    <script src="script.js?v=13"></script>
+    <script type="module" src="comments.js?v=13"></script>
   </body>
 </html>
